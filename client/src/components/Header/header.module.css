@@ -1,0 +1,17 @@
+.header{
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  background: rgba(11,18,32,.55);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo{ font-weight: 800; letter-spacing:.2px; }
+.nav{ display:flex; align-items:center; gap: 16px; flex-wrap: wrap; justify-content:flex-end; }
+.link{ padding: 8px 10px; border-radius: 12px; border: 1px solid transparent; }
+.link:hover{ border-color: rgba(255,255,255,.12); background: rgba(255,255,255,.03); }
+.badge{ margin-left:8px; padding:2px 8px; border-radius: 999px; background: rgba(109,94,252,.25); border:1px solid rgba(109,94,252,.5); }
+.balance{ color: rgba(232,238,252,.9); padding: 8px 10px; border:1px solid rgba(255,255,255,.10); border-radius: 12px; background: rgba(255,255,255,.03); }
+.btn{ padding: 8px 12px; }
+

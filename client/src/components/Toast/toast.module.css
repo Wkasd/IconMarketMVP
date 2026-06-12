@@ -1,0 +1,18 @@
+.wrap{
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 9999;
+}
+.toast{
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(17,27,51,.95);
+  border: 1px solid rgba(255,255,255,.14);
+  color: var(--text);
+  min-width: 240px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.35);
+}
+.success{ border-color: rgba(61,220,151,.55); }
+.danger{ border-color: rgba(255,77,109,.55); }
+

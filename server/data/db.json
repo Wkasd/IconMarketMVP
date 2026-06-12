@@ -1,0 +1,620 @@
+{
+  "users": [
+    {
+      "id": "1780723227269",
+      "email": "hui@gmail.com",
+      "passwordHash": "$2a$10$Go6jTt3GXxSYsewcAnplQOBHgh..Mefw2JK7UT1qrFYoZkMHp.rw2",
+      "balance": 855,
+      "purchases": [
+        {
+          "purchaseId": "82148ad4-c5d2-4f1b-9f1a-5aa576475f67",
+          "iconId": "bell",
+          "iconName": "Bell",
+          "purchaseDate": "2026-06-06T05:20:43.837Z",
+          "downloadToken": "a98b1131564a50cc9a5fd8b3627eaca4"
+        },
+        {
+          "purchaseId": "dc0ee73b-ae16-457d-87d9-309763ac530b",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-06T05:20:43.837Z",
+          "downloadToken": "77a2ed334a81a2956f68f01f5057a652"
+        },
+        {
+          "purchaseId": "91b5241d-2f6c-48bf-b6b5-f6eeccb652d5",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-06T05:20:43.837Z",
+          "downloadToken": "251845efd5929216faecdcf094d61dfd"
+        },
+        {
+          "purchaseId": "b102f49a-e024-4f93-a67e-2f9b7ae8e332",
+          "iconId": "user",
+          "iconName": "User",
+          "purchaseDate": "2026-06-06T05:20:43.837Z",
+          "downloadToken": "bf7511b3c0fac3e449759977b8ac1fe1"
+        }
+      ]
+    },
+    {
+      "id": "1780723967179",
+      "email": "hui@gmail",
+      "passwordHash": "$2a$10$NhRRtuFr.6116yTzoxcNtehq5RDwD6gljKKzGosDLy2Sh.vbRNlxS",
+      "balance": 8015,
+      "purchases": [
+        {
+          "purchaseId": "a9452a75-b651-4860-8371-feabd32a1e4a",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "45012b74a2caf267ceacd424e67d6542"
+        },
+        {
+          "purchaseId": "c6528444-c7cf-4974-b13b-54e8921794e7",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "2ee735c71ad2f706ca759b0d4236fb80"
+        },
+        {
+          "purchaseId": "44921c41-0c2b-4bd1-926f-060e03a17336",
+          "iconId": "user",
+          "iconName": "User",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "1957664f664ec62bd811813203f57f6b"
+        },
+        {
+          "purchaseId": "03f7cd05-9246-4fa5-b949-ee7407e70126",
+          "iconId": "bell",
+          "iconName": "Bell",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "0820901dc87f038acbef7e2a16b2dafb"
+        },
+        {
+          "purchaseId": "18823445-c04c-41c4-bf2c-584c6b122882",
+          "iconId": "search",
+          "iconName": "Search",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "86dff516166f5a048c6ac21cb9604d03"
+        },
+        {
+          "purchaseId": "72446bc6-fb2d-49dc-8d8b-5301c04ffd48",
+          "iconId": "settings",
+          "iconName": "Settings",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "d3514ef44fa8b98475d957da56730777"
+        },
+        {
+          "purchaseId": "aa6706a1-e928-4940-ab87-fd3ea889e590",
+          "iconId": "settings",
+          "iconName": "Settings",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "7b415061bd5dc697e509bebc1036cdcf"
+        },
+        {
+          "purchaseId": "836727eb-1964-4f20-bf38-21602249f57b",
+          "iconId": "settings",
+          "iconName": "Settings",
+          "purchaseDate": "2026-06-06T05:33:25.805Z",
+          "downloadToken": "425aa99ae1fa79ae2ddd3e2b19e4a8a6"
+        },
+        {
+          "purchaseId": "b3f47ff7-9596-40ad-9c45-35f313db5b6a",
+          "iconId": "settings",
+          "iconName": "Settings",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "7891c182f3c513091c5f43e3b24fbb7f"
+        },
+        {
+          "purchaseId": "8854cc8e-f1a9-4709-9d0d-fa1cc93e7276",
+          "iconId": "settings",
+          "iconName": "Settings",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "2eac1e3d96121f766f9c613d1970effb"
+        },
+        {
+          "purchaseId": "025b7e0b-5d42-4186-a3e3-81cbc652f1e5",
+          "iconId": "settings",
+          "iconName": "Settings",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "f93fa21302c440687ab7309c04583a6c"
+        },
+        {
+          "purchaseId": "1ca6fa57-a243-4204-a2c2-cdb3be547934",
+          "iconId": "home",
+          "iconName": "Home",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "8f8933ac0baefccc32d7ea3848aacd2f"
+        },
+        {
+          "purchaseId": "131ec127-91f1-4ce4-9562-beda332ef95b",
+          "iconId": "home",
+          "iconName": "Home",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "a2bd82aac6a55f389c7752cb543d856f"
+        },
+        {
+          "purchaseId": "5ac1b282-8285-4eec-8573-730b7e0df975",
+          "iconId": "home",
+          "iconName": "Home",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "a7a7da1bf3e8ade7a3fa75c7c1fa9875"
+        },
+        {
+          "purchaseId": "71f92339-9335-4983-80b0-248a820790e4",
+          "iconId": "chat",
+          "iconName": "Chat",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "dbacd996e0ccb1820d6884fccf3e684b"
+        },
+        {
+          "purchaseId": "534f257c-e796-41c2-a85f-7c2480dd507f",
+          "iconId": "chat",
+          "iconName": "Chat",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "ef3cffb35447dbbed7d3bda478274720"
+        },
+        {
+          "purchaseId": "d2a22c00-f479-458e-a820-589c8ddce62a",
+          "iconId": "music",
+          "iconName": "Music",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "37daae81cddfc624336268fcccdb1a28"
+        },
+        {
+          "purchaseId": "0b685e1d-0812-4633-a506-65ccd97eeb5e",
+          "iconId": "play",
+          "iconName": "Play",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "b207637e56428bb82378c8a9a586b9ac"
+        },
+        {
+          "purchaseId": "a0bdefba-d382-4bbc-b475-cd0e19852aac",
+          "iconId": "shield",
+          "iconName": "Shield",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "2c591f8d3f588f4515436db03a048036"
+        },
+        {
+          "purchaseId": "673e8bb7-ee80-48df-9c68-d56a7de5c7f3",
+          "iconId": "globe",
+          "iconName": "Globe",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "5b8aef3116568813ba6e9639ffa540cf"
+        },
+        {
+          "purchaseId": "cd4a2328-f0ba-4949-92b9-ab41d136b44d",
+          "iconId": "lock",
+          "iconName": "Lock",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "1f6f6fe3141a64d3de9b5183bbebd4cf"
+        },
+        {
+          "purchaseId": "df50aca9-811d-433f-a8cc-901ce4bf2395",
+          "iconId": "cup",
+          "iconName": "Cup",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "f8439b5976d62d98e8102a2536ac0149"
+        },
+        {
+          "purchaseId": "6ef848c4-6bb8-49b3-856e-a3e54e988587",
+          "iconId": "gift",
+          "iconName": "Gift",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "4e3c4b84f12693bda839395ac352c7cf"
+        },
+        {
+          "purchaseId": "54c86a31-7827-47bd-9531-74823414662a",
+          "iconId": "cart",
+          "iconName": "Cart",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "bc70f7e834b4b7304cdfe69c13898268"
+        },
+        {
+          "purchaseId": "b71b3251-9efb-4b75-b873-1174cdf3e361",
+          "iconId": "map",
+          "iconName": "Map",
+          "purchaseDate": "2026-06-06T05:33:25.806Z",
+          "downloadToken": "fa1ca7673c5126450c0e85ff253956ed"
+        },
+        {
+          "purchaseId": "2285b34e-47ab-4dd0-bd45-220b3b7c612e",
+          "iconId": "play",
+          "iconName": "Play",
+          "purchaseDate": "2026-06-07T06:45:50.811Z",
+          "downloadToken": "02827319bfb8efa27d61c8bc2b42d8a5"
+        },
+        {
+          "purchaseId": "ef7ebe20-377f-42b4-b63c-1140135c1247",
+          "iconId": "music",
+          "iconName": "Music",
+          "purchaseDate": "2026-06-07T06:45:50.811Z",
+          "downloadToken": "b8265866bed2fa0e6ece11db453165e7"
+        },
+        {
+          "purchaseId": "9ca7902d-a26e-40fe-bbc2-edf1eb677ef7",
+          "iconId": "camera",
+          "iconName": "Camera",
+          "purchaseDate": "2026-06-07T06:45:50.811Z",
+          "downloadToken": "37449c7c78409439924e4562ea265cc3"
+        }
+      ]
+    },
+    {
+      "id": "1780814799192",
+      "email": "das@gmail.com",
+      "passwordHash": "$2a$10$7NgwEO2VHc7uD3dHEjg59.R.PGNjfwo0FS8/q33Flga3XRK1oveFu",
+      "balance": 356,
+      "purchases": [
+        {
+          "purchaseId": "eca75eda-7ab5-4146-9512-d5a7045cb8d7",
+          "iconId": "cup",
+          "iconName": "Cup",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "bf5412a49113c5b1719a53a32b12af68"
+        },
+        {
+          "purchaseId": "0ac7398a-61f2-48b9-b6be-c471a0dd7397",
+          "iconId": "wave",
+          "iconName": "Wave",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "a51de2750a2774ddab844c790ce09ec6"
+        },
+        {
+          "purchaseId": "d3af6e63-0326-4676-9b53-7b79c2c2351a",
+          "iconId": "cloud",
+          "iconName": "Cloud",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "955fbbee3f7c66f298ea6b870762a898"
+        },
+        {
+          "purchaseId": "c3e748bd-4630-4c7c-9f4c-315eae60dc31",
+          "iconId": "gift",
+          "iconName": "Gift",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "982b103e5f04ae1549fae7461a7503cc"
+        },
+        {
+          "purchaseId": "15b8c49a-1d77-4288-988b-9ba5052b15e7",
+          "iconId": "leaf",
+          "iconName": "Leaf",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "515ef067a02612b2d897de4d3dc8d14c"
+        },
+        {
+          "purchaseId": "474d6dde-f89b-44bc-904d-ae34d9ccaed3",
+          "iconId": "bolt",
+          "iconName": "Bolt",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "fce8fdc437795ccd27b279824b8d60e1"
+        },
+        {
+          "purchaseId": "c9a254b8-cdaa-444c-89b9-30fd4fc82c38",
+          "iconId": "globe",
+          "iconName": "Globe",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "8297255a9d6f7975701cda8806e7253b"
+        },
+        {
+          "purchaseId": "21647e16-2de1-430f-b2af-22ea575433b4",
+          "iconId": "lock",
+          "iconName": "Lock",
+          "purchaseDate": "2026-06-07T06:46:55.909Z",
+          "downloadToken": "00126f7c204966e39ac9bfb0727a0123"
+        },
+        {
+          "purchaseId": "b14d320b-8a6c-410d-baf4-e03b8d1cb191",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-08T08:58:24.684Z",
+          "downloadToken": "6fce432a22c18114fa06fa00c35579ed"
+        },
+        {
+          "purchaseId": "eaa0aae4-f98b-4645-947b-9719027f9504",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-08T08:58:24.684Z",
+          "downloadToken": "f4179483db990e8559553075fbc3a7d1"
+        },
+        {
+          "purchaseId": "c4381a2a-ccae-4d2f-9f23-7ce80b149050",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-08T08:58:24.684Z",
+          "downloadToken": "9376b2ae116ca0ef571edf952e46c649"
+        },
+        {
+          "purchaseId": "4104e76f-0063-417e-8b67-f068f77dc1b4",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-08T09:37:13.460Z",
+          "downloadToken": "3147f15add20e6905808223acb85dd92"
+        },
+        {
+          "purchaseId": "86db9324-c7ed-44cf-8003-61a5b0fcef56",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-08T09:37:24.461Z",
+          "downloadToken": "37a6dd201468e15049d954b15d761296"
+        }
+      ]
+    },
+    {
+      "id": "1780840091547",
+      "email": "huiewq@gmail.com",
+      "passwordHash": "$2a$10$/ZP9i9SzduYCpGHrCVe1kObWsu25X0CjteJAYDDfJQV201yGrRCmK",
+      "balance": 1481,
+      "purchases": [
+        {
+          "purchaseId": "b3ed766b-0bf2-4e36-bba9-ed0280403884",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-07T13:48:18.687Z",
+          "downloadToken": "14f0cc50f3f199bae9f44f884c3efdb8"
+        },
+        {
+          "purchaseId": "1689a98a-8e0d-4d88-b37b-784fc6b3bb6f",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-07T13:48:18.687Z",
+          "downloadToken": "5eb844d8ea85a34df3c807b4bf52ed5b"
+        },
+        {
+          "purchaseId": "3903c6a9-d77b-4beb-a0ce-f7bafd340d86",
+          "iconId": "user",
+          "iconName": "User",
+          "purchaseDate": "2026-06-11T11:02:57.674Z",
+          "downloadToken": "eb4cd89f7da77d326b85722d81260d9f"
+        },
+        {
+          "purchaseId": "06a4c27f-ce3a-4e35-ad94-7ec34a40cfdb",
+          "iconId": "user",
+          "iconName": "User",
+          "purchaseDate": "2026-06-11T11:02:57.674Z",
+          "downloadToken": "26d3a097adb8a91914ddd7caa9cbb57a"
+        },
+        {
+          "purchaseId": "fb4bae53-5e99-4409-97cb-8cbcffe1c34b",
+          "iconId": "user",
+          "iconName": "User",
+          "purchaseDate": "2026-06-11T11:02:57.674Z",
+          "downloadToken": "81f60cefb85dbdce6de2a4f8469a9215"
+        },
+        {
+          "purchaseId": "e613522c-b281-49d3-a884-d6b5e716b684",
+          "iconId": "bell",
+          "iconName": "Bell",
+          "purchaseDate": "2026-06-11T11:02:57.674Z",
+          "downloadToken": "29e3ca6f82bbaae70f17aca15899246f"
+        },
+        {
+          "purchaseId": "6eae883d-15cb-4cf1-b2ce-20af0a419fd3",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-11T11:02:57.674Z",
+          "downloadToken": "893240b1f8a2648b05da262c00b45692"
+        },
+        {
+          "purchaseId": "d24cb4f0-7201-4463-b478-66a0b142000a",
+          "iconId": "star",
+          "iconName": "Star",
+          "purchaseDate": "2026-06-11T12:24:46.229Z",
+          "downloadToken": "cdbfaead6b33ca8001ea531df5b0af24"
+        },
+        {
+          "purchaseId": "7784a4a1-76c9-455d-917f-009690c89df2",
+          "iconId": "shield",
+          "iconName": "Shield",
+          "purchaseDate": "2026-06-11T12:24:57.297Z",
+          "downloadToken": "25ea2c1b16894383fd722144d121392d"
+        }
+      ]
+    },
+    {
+      "id": "1781181528716",
+      "email": "lyu@gmail.com",
+      "passwordHash": "$2a$10$cRLE9GYoClsjf5xis5jLSuEnJjDEFiqqP/pKr9EC8ORusu/rGNFsG",
+      "balance": 452,
+      "purchases": [
+        {
+          "purchaseId": "0f78002f-ddcf-4b75-91cf-a6de16d69809",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-11T12:39:17.342Z",
+          "downloadToken": "43656f6a2aee67997b9e15025d454952"
+        },
+        {
+          "purchaseId": "c9354b7a-fc6f-41b6-8c39-1351d3b4da20",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-11T12:39:17.342Z",
+          "downloadToken": "dff6def66b3e77968908edab6b35fa17"
+        },
+        {
+          "purchaseId": "bbcffc4f-a5ae-4122-a662-5c5c84b8119c",
+          "iconId": "heart",
+          "iconName": "Heart",
+          "purchaseDate": "2026-06-11T12:39:17.342Z",
+          "downloadToken": "5015abd3c1a42fa8e0e262eb49c30e5f"
+        },
+        {
+          "purchaseId": "fcc2481e-6059-4856-97bf-57af5cfadfa3",
+          "iconId": "bolt",
+          "iconName": "Bolt",
+          "purchaseDate": "2026-06-11T12:39:39.026Z",
+          "downloadToken": "1316f06bedd3c59bfea3c647bda1969d"
+        },
+        {
+          "purchaseId": "de92d7b0-5af2-43c2-878c-7a41b649e3b3",
+          "iconId": "bolt",
+          "iconName": "Bolt",
+          "purchaseDate": "2026-06-11T12:39:39.026Z",
+          "downloadToken": "ce7028c77b0123ecd3560bc24afa2400"
+        },
+        {
+          "purchaseId": "757d404e-9c7e-4c04-90e0-7f73fb0f38d9",
+          "iconId": "bolt",
+          "iconName": "Bolt",
+          "purchaseDate": "2026-06-11T12:39:39.026Z",
+          "downloadToken": "dfbc9728b6fbc61e06fe487d9233226b"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "id": "user",
+      "name": "User",
+      "price": 15,
+      "imageUrl": "/icons/user.png",
+      "category": "ui"
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "price": 10,
+      "imageUrl": "/icons/heart.png",
+      "category": "social"
+    },
+    {
+      "id": "star",
+      "name": "Star",
+      "price": 12,
+      "imageUrl": "/icons/star.png",
+      "category": "social"
+    },
+    {
+      "id": "bell",
+      "name": "Bell",
+      "price": 8,
+      "imageUrl": "/icons/bell.png",
+      "category": "ui"
+    },
+    {
+      "id": "chat",
+      "name": "Chat",
+      "price": 14,
+      "imageUrl": "/icons/chat.png",
+      "category": "social"
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "price": 11,
+      "imageUrl": "/icons/home.png",
+      "category": "ui"
+    },
+    {
+      "id": "settings",
+      "name": "Settings",
+      "price": 16,
+      "imageUrl": "/icons/settings.png",
+      "category": "ui"
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "price": 9,
+      "imageUrl": "/icons/search.png",
+      "category": "ui"
+    },
+    {
+      "id": "camera",
+      "name": "Camera",
+      "price": 18,
+      "imageUrl": "/icons/camera.png",
+      "category": "media"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "price": 17,
+      "imageUrl": "/icons/music.png",
+      "category": "media"
+    },
+    {
+      "id": "play",
+      "name": "Play",
+      "price": 13,
+      "imageUrl": "/icons/play.png",
+      "category": "media"
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "price": 20,
+      "imageUrl": "/icons/shield.png",
+      "category": "security"
+    },
+    {
+      "id": "lock",
+      "name": "Lock",
+      "price": 19,
+      "imageUrl": "/icons/lock.png",
+      "category": "security"
+    },
+    {
+      "id": "globe",
+      "name": "Globe",
+      "price": 7,
+      "imageUrl": "/icons/globe.png",
+      "category": "ui"
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "price": 6,
+      "imageUrl": "/icons/bolt.png",
+      "category": "ui"
+    },
+    {
+      "id": "leaf",
+      "name": "Leaf",
+      "price": 9,
+      "imageUrl": "/icons/leaf.png",
+      "category": "nature"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "price": 10,
+      "imageUrl": "/icons/cloud.png",
+      "category": "media"
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "price": 15,
+      "imageUrl": "/icons/wave.png",
+      "category": "media"
+    },
+    {
+      "id": "cup",
+      "name": "Cup",
+      "price": 8,
+      "imageUrl": "/icons/cup.png",
+      "category": "food"
+    },
+    {
+      "id": "gift",
+      "name": "Gift",
+      "price": 14,
+      "imageUrl": "/icons/gift.png",
+      "category": "food"
+    },
+    {
+      "id": "map",
+      "name": "Map",
+      "price": 16,
+      "imageUrl": "/icons/map.png",
+      "category": "ui"
+    },
+    {
+      "id": "cart",
+      "name": "Cart",
+      "price": 12,
+      "imageUrl": "/icons/cart.png",
+      "category": "commerce"
+    }
+  ]
+}

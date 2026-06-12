@@ -1,0 +1,10 @@
+.row{ padding: 12px; display:flex; align-items:center; justify-content:space-between; gap: 16px; }
+.left{ display:flex; align-items:center; gap: 12px; }
+.icon{ width: 44px; height: 44px; object-fit: contain; }
+.name{ font-weight:700; }
+.unit{ color: rgba(232,238,252,.7); font-size: 13px; margin-top: 2px; }
+.right{ display:flex; align-items:center; gap: 12px; }
+.qty{ width: 90px; }
+.lineTotal{ min-width: 110px; text-align:right; color: rgba(232,238,252,.85); font-weight: 700; }
+.remove{ padding: 10px 12px; }
+
